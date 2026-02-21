@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Django × Snowflake サンプル</title>
+</head>
+<body>
+  <h1>Django × Snowflake サンプル</h1>
+  <p>Django から <code>connection.cursor()</code> で Raw SQL を発行し、テーブル・プロシージャを操作します。</p>
+  <ul>
+    <li><a href="{% url 'create-table' %}">1. テーブル作成</a> … <code>CREATE TABLE sample_log</code></li>
+    <li><a href="{% url 'create-procedure' %}">2. プロシージャ作成</a> … <code>CREATE PROCEDURE sample_hello, sample_log_message</code></li>
+    <li><a href="{% url 'call-procedure' %}">3. プロシージャ実行</a> … <code>CALL sample_hello('World')</code>（?name=xxx で名前指定可）</li>
+  </ul>
+  <p>※ 同じ操作は <code>python manage.py snowflake_create_table</code> 等の管理コマンドからも実行できます。</p>
+</body>
+</html>
